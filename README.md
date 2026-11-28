@@ -1,9 +1,8 @@
 # Hi, I'm Sachin 👋
 
-**IT Security & DevSecOps Engineer** · Bengaluru, India
+**SaaS Security & DevSecOps Engineer** · Bengaluru, India
 
-I find security holes before attackers do, then help teams ship safely.
-By day I run security for a manufacturing company: VAPT, AWS and Cloudflare security architecture, and endpoint and email security.
+I find security holes in web apps, APIs, cloud and AI features before attackers do, then help teams ship safely and pass enterprise security reviews.
 
 **Available for freelance work** → [demo.sachininfo.xyz](https://demo.sachininfo.xyz)
 
@@ -15,13 +14,15 @@ By day I run security for a manufacturing company: VAPT, AWS and Cloudflare secu
 | **AWS Security Review** | IAM least privilege, CloudTrail, GuardDuty, Secrets Manager, and a backup restore test |
 | **Cloudflare Lockdown** | WAF, rate limiting, origin protection, mTLS |
 | **Go-Live Deployment** | Docker, CI/CD with security gates, HTTPS, backups, auto-rollback |
+| **SaaS Enterprise Readiness** | Security questionnaires and SOC 2 / ISO 27001 technical controls, so you can close bigger deals |
+| **AI / LLM App Security** | Prompt injection, data leakage and RAG risks, mapped to the OWASP LLM Top 10 |
 
-## Real findings
+## Typical findings I fix
 
-- 🔴 **Critical:** origin server reachable directly, bypassing WAF, mTLS and geo-blocking. Fixed and re-verified on every hostname.
-- 🟠 **High:** no rate limit on login. Closed, with before/after evidence.
-- 🔐 Cloudflare mTLS + MFA rolled out for **400+ users and 600+ devices**.
-- 💾 Full RDS restore test across **190+ tables and 1M+ rows**. Recovery proven, not assumed.
+- 🔴 Origin servers reachable directly, bypassing the WAF/CDN
+- 🔴 Broken access control / IDOR: users reading other users' data
+- 🟠 Weak JWT/session handling, and no rate limit on login or OTP
+- 🟠 Over-permissive IAM, public buckets, secrets in code
 
 ## Featured projects
 
